@@ -32,6 +32,41 @@
 
 程序会自动找它。找不到时，用 `--jy "文件夹"` 或环境变量 `JY_DLL_DIR` 指定。
 
+## 换一台电脑怎么用
+
+本仓库不带剪映的 DLL：那是剪映公司的程序，不能转发。只放一个 DLL 多半也不够，它可能还要用到同文件夹里的其他文件。
+
+| 功能 | 没有剪映 11.5 |
+|---|---|
+| `fix-srt` | 能用，装了 Python 就行 |
+| 其他命令 | 处理加密草稿时不能用 |
+
+步骤（只支持 Windows）：
+
+1. 安装 64 位 Python，建议 3.13。
+2. 下载剪映 11.5 的官方安装包：
+
+   ```powershell
+   winget download --id ByteDance.JianyingPro --exact --version 11.5.0.14471 --download-directory "D:\剪映11.5"
+   ```
+
+3. 安装 11.5。如果电脑上已有新版剪映，先别装：没测过会不会影响新版。
+4. 下载本项目（私有仓库要先登录 GitHub）：
+
+   ```powershell
+   git clone https://github.com/Carlton-Li/CapcutCli.git C:\AI\CapcutCli
+   ```
+
+5. 检查：
+
+   ```powershell
+   py -3 C:\AI\CapcutCli\jy.py check
+   ```
+
+   看到 `"ok": true`，就说明加解密能用。
+
+以上步骤还没在第二台电脑上实测。2026-12-03 查询时，winget 里还列着这个版本。
+
 ## 怎么调用
 
 在其他项目里写完整路径就行：
