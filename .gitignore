@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.srt
+*.json
+*.mp4
+.env
