@@ -51,7 +51,7 @@
    ```
 
 3. 安装 11.5。如果电脑上已有新版剪映，先别装：没测过会不会影响新版。
-4. 下载本项目（私有仓库要先登录 GitHub）：
+4. 克隆本项目：
 
    ```powershell
    git clone https://github.com/Carlton-Li/CapcutCli.git C:\AI\CapcutCli
